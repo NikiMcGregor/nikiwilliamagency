@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Niki William Agency – Life Insurance Options</title>
+  <meta name="description" content="Niki William Agency helps you explore life insurance options. No guaranteed pricing or coverage. Subject to underwriting and carrier approval." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🟢</text></svg>">
+  <style>
+    :root {
+      --brand-green: #0f766e; /* deep teal/green */
+      --brand-green-600: #0d9488;
+      --brand-ivory: #f8f5ec; /* warm ivory */
+      --ink: #0f172a; /* slate-900 */
+      --muted: #475569; /* slate-600 */
+      --ring: rgba(13,148,136,.25);
+      --radius: 16px;
+    }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--ink);
+      background: var(--brand-ivory);
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 24px; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: linear-gradient(180deg, rgba(248,245,236,0.96), rgba(248,245,236,0.85));
+      backdrop-filter: saturate(1.3) blur(6px);
+      border-bottom: 1px solid rgba(15,23,42,.06);
+    }
+    .brand { display: flex; gap: 12px; align-items: center; font-weight: 800; letter-spacing: -0.02em; }
+    .dot { width: 14px; height: 14px; border-radius: 999px; background: var(--brand-green); box-shadow: 0 0 0 6px rgba(13,148,136,.15); }
+    .nav { display: flex; gap: 16px; align-items: center; }
+    .btn {
+      appearance: none; border: 0; border-radius: var(--radius);
+      background: var(--brand-green);
+      color: white; font-weight: 700; padding: 12px 18px; cursor: pointer;
+      transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+      box-shadow: 0 8px 24px rgba(13,148,136,.22);
+    }
+    .btn.secondary { background: #0b534c; box-shadow: none; }
+    .btn:hover { transform: translateY(-1px); background: var(--brand-green-600); }
+    .btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+
+    .hero {
+      padding: 72px 0 32px;
+      display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center;
+    }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+    .card {
+      background: white; border: 1px solid rgba(15,23,42,.06); border-radius: 20px;
+      box-shadow: 0 24px 60px -24px rgba(2,6,23,.18);
+    }
+    .pad { padding: 24px; }
+    h1 { font-size: clamp(28px, 3.6vw, 44px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: clamp(15px, 1.6vw, 18px); }
+
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-grid .full { grid-column: 1/-1; }
+    @media (max-width: 700px){ .form-grid { grid-template-columns: 1fr; } }
+
+    label { font-size: 12px; font-weight: 700; color: #0f172a; letter-spacing: .02em; text-transform: uppercase; }
+    .control { margin-top: 6px; }
+    input, select, textarea {
+      width: 100%; padding: 12px 14px; border-radius: 12px;
+      border: 1px solid rgba(15,23,42,.12); background: #f9fafb;
+      transition: border-color .12s ease, box-shadow .12s ease, background .12s ease;
+      font-size: 16px;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none; border-color: var(--brand-green-600);
+      box-shadow: 0 0 0 4px var(--ring);
+      background: white;
+    }
+
+    .disclaimer { font-size: 12px; color: var(--muted); line-height: 1.6; }
+    .muted { color: var(--muted); }
+    .check { display: flex; gap: 10px; align-items: flex-start; }
+    .pill { display:inline-block; font-size:12px; padding:6px 10px; border-radius:999px; background: #ecfdf5; color: #064e3b; border:1px solid #a7f3d0; }
+
+    footer { margin-top: 48px; padding: 40px 0; color: var(--muted); font-size: 14px; }
+    .footer-grid { display:grid; grid-template-columns: 1fr auto; gap: 16px; align-items:center; }
+    @media (max-width: 700px){ .footer-grid { grid-template-columns: 1fr; } }
+
+    .section { padding: 56px 0; }
+    .list { display:grid; gap: 12px; }
+    .list li { background: white; border: 1px dashed rgba(13,148,136,.35); padding: 12px 14px; border-radius: 12px; }
+  </style>
+
+  <!-- Optional: Meta / Pixel placeholders (paste your IDs if you use them) -->
+  <!-- <script>/* Facebook Pixel / Google Tag Manager can go here */</script> -->
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
+      <div class="brand"><span class="dot"></span><span>Niki William Agency</span></div>
+      <nav class="nav">
+        <a href="#how" class="muted">How it works</a>
+        <a href="#privacy" class="muted">Privacy</a>
+        <a href="#contact" class="muted">Contact</a>
+        <a href="#quote" class="btn">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <span class="pill">Compliant, transparent & human</span>
+        <h1>Explore Life Insurance Options with Guidance — No Obligations</h1>
+        <p class="lead">Replace this paragraph with the **exact compliant verbiage** from your friend’s site. We’ll keep statements factual (no guarantees, quotes, or outcomes) and include required disclosures. <strong>Paste text here</strong> and we’ll lock it in.</p>
+        <div style="display:flex; gap:12px; margin-top:16px; flex-wrap:wrap;">
+          <a class="btn" href="#quote">Start Application</a>
+          <a class="btn secondary" href="#how">How it works</a>
+        </div>
+      </div>
+      <div class="card pad">
+        <h2 id="quote" style="margin:0 0 8px;">Secure Lead Form</h2>
+        <p class="muted" style="margin:0 0 16px;">We use encrypted transmission. Submitting doesn’t guarantee coverage or pricing. Subject to underwriting.</p>
+
+        <!--
+          IMPORTANT: Match your friend’s exact questions here.
+          Below is a sensible default set. You can remove/add fields while keeping the structure.
+        -->
+        <form id="lead-form" class="form-grid" novalidate>
+          <div class="full">
+            <label for="full_name">Full Name</label>
+            <div class="control"><input id="full_name" name="full_name" autocomplete="name" required /></div>
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <div class="control"><input id="email" name="email" type="email" autocomplete="email" required /></div>
+          </div>
+          <div>
+            <label for="phone">Phone</label>
+            <div class="control"><input id="phone" name="phone" type="tel" autocomplete="tel" required /></div>
+          </div>
+
+          <div>
+            <label for="state">State of Residence</label>
+            <div class="control">
+              <select id="state" name="state" required>
+                <option value="">Select...</option>
+                <option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option>
+                <option>CO</option><option>CT</option><option>DE</option><option>FL</option><option>GA</option>
+                <option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option>
+                <option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option>
+                <option>MA</option><option>MI</option><option>MN</option><option>MS</option><option>MO</option>
+                <option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option>
+                <option>NM</option><option>NY</option><option>NC</option><option>ND</option><option>OH</option>
+                <option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SC</option>
+                <option>SD</option><option>TN</option><option>TX</option><option>UT</option><option>VT</option>
+                <option>VA</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="dob">Date of Birth</label>
+            <div class="control"><input id="dob" name="dob" type="date" required /></div>
+          </div>
+
+          <div>
+            <label for="tobacco">Tobacco/Nicotine Use</label>
+            <div class="control">
+              <select id="tobacco" name="tobacco" required>
+                <option value="">Select...</option>
+                <option value="never">Never</option>
+                <option value="former">Former</option>
+                <option value="current">Current</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="coverage_goal">Coverage Goal</label>
+            <div class="control">
+              <select id="coverage_goal" name="coverage_goal" required>
+                <option value="">Select...</option>
+                <option value="final_expense">Final Expense</option>
+                <option value="term">Term Life</option>
+                <option value="whole">Whole Life</option>
+                <option value="mortgage">Mortgage Protection</option>
+                <option value="income_replacement">Income Replacement</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="full">
+            <label for="notes">Notes (optional)</label>
+            <div class="control"><textarea id="notes" name="notes" rows="3" placeholder="Anything else you want us to know"></textarea></div>
+          </div>
+
+          <!-- Consent & compliance -->
+          <div class="full check">
+            <input id="consent" name="consent" type="checkbox" required style="margin-top:4px; width:18px; height:18px;" />
+            <label for="consent" style="text-transform:none; letter-spacing:0; font-weight:500;">
+              I understand this inquiry is not an application for coverage and does not guarantee eligibility, rates, or issuance. By submitting, I consent to be contacted at the number and email provided, including by call, text, or email. Message & data rates may apply. I can opt out anytime.
+            </label>
+          </div>
+
+          <!-- Hidden UTM fields (auto-populated by JS) -->
+          <input type="hidden" id="utm_source" name="utm_source" />
+          <input type="hidden" id="utm_medium" name="utm_medium" />
+          <input type="hidden" id="utm_campaign" name="utm_campaign" />
+
+          <div class="full" style="display:flex; gap:12px; align-items:center;">
+            <button class="btn" type="submit">Submit Securely</button>
+            <span id="form-status" class="muted" role="status"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="how" class="section container">
+      <h3 style="margin:0 0 12px;">How it works</h3>
+      <p class="muted" style="margin:0 0 16px;">Replace this section with your compliant process language from your friend’s site. No promises or guaranteed quotes; we’ll reflect review, underwriting, and carrier determination steps.</p>
+      <ol class="list">
+        <li>Share your details (consent required).</li>
+        <li>We review options with licensed professionals.</li>
+        <li>Carrier underwriting determines eligibility and rates.</li>
+        <li>If approved, you choose to proceed or not. No obligation.</li>
+      </ol>
+    </section>
+
+    <section id="privacy" class="section container card pad">
+      <h3 style="margin:0 0 8px;">Disclosures & Privacy</h3>
+      <p class="disclaimer">
+        Coverage and eligibility are determined by the issuing carrier and are subject to underwriting guidelines. Product availability and features vary by state and carrier. Information on this site is for educational purposes and does not constitute a solicitation in jurisdictions where we are not licensed. Submission of information does not guarantee a quote, offer, or issuance of a policy. Any sample figures are illustrative only and not a guarantee of future performance.
+      </p>
+    </section>
+  </main>
+
+  <footer class="container footer-grid">
+    <div>
+      © <span id="year"></span> Niki William Agency. All rights reserved.
+      <div id="contact" class="muted">Email: <a href="mailto:info@nikiwilliamagency.com">info@nikiwilliamagency.com</a></div>
+    </div>
+    <div><a class="btn" href="#quote">Get Started</a></div>
+  </footer>
+
+  <script>
+    // ---- BRAND & YEAR ----
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ---- UTM autopopulate ----
+    const params = new URLSearchParams(location.search);
+    ['utm_source','utm_medium','utm_campaign'].forEach(k=>{
+      const el = document.getElementById(k);
+      if(el) el.value = params.get(k) || '';
+    });
+
+    // ---- Supabase wiring (client-side) ----
+    // Replace with your Supabase project credentials
+    const SUPABASE_URL = 'https://YOUR_PROJECT_ID.supabase.co';
+    const SUPABASE_ANON_KEY = 'YOUR_ANON_KEY';
+
+    // Lightweight loader for supabase-js via ESM (optional). If you prefer, post to a Vercel API route instead.
+    let supabase; (async () => {
+      try {
+        const { createClient } = await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+        supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      } catch (e) {
+        console.warn('Supabase SDK failed to load. Form will POST to fallback endpoint if configured.', e);
+      }
+    })();
+
+    const form = document.getElementById('lead-form');
+    const statusEl = document.getElementById('form-status');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      statusEl.textContent = 'Submitting…';
+
+      const data = Object.fromEntries(new FormData(form).entries());
+      if(!data.consent){
+        statusEl.textContent = 'Please accept the consent to proceed.';
+        return;
+      }
+
+      // Minimal client-side validation
+      const required = ['full_name','email','phone','state','dob','tobacco','coverage_goal'];
+      for (const k of required){ if(!String(data[k]||'').trim()){ statusEl.textContent = 'Please complete all required fields.'; return; } }
+
+      try {
+        if (supabase) {
+          const payload = {
+            full_name: data.full_name,
+            email: data.email,
+            phone: data.phone,
+            state: data.state,
+            dob: data.dob,
+            tobacco: data.tobacco,
+            coverage_goal: data.coverage_goal,
+            notes: data.notes || null,
+            utm_source: data.utm_source || null,
+            utm_medium: data.utm_medium || null,
+            utm_campaign: data.utm_campaign || null,
+            consent: true
+          };
+
+          const { error } = await supabase.from('leads').insert([payload]);
+          if (error) throw error;
+
+          statusEl.textContent = 'Submitted. Redirecting…';
+          setTimeout(()=>{ location.href = '/thank-you.html'; }, 600);
+        } else {
+          // Fallback: POST to a custom endpoint (e.g., Vercel serverless function)
+          // await fetch('/api/lead', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data) });
+          statusEl.textContent = 'Submitted (offline demo).';
+        }
+      } catch (err) {
+        console.error(err);
+        statusEl.textContent = 'Something went wrong. Please try again.';
+      }
+    });
+  </script>
+
+  <!--
+    SUPABASE TABLE (run in SQL editor):
+
+    create table if not exists public.leads (
+      id bigint generated always as identity primary key,
+      created_at timestamp with time zone default now(),
+      full_name text not null,
+      email text not null,
+      phone text not null,
+      state text not null,
+      dob date not null,
+      tobacco text not null,
+      coverage_goal text not null,
+      notes text,
+      utm_source text,
+      utm_medium text,
+      utm_campaign text,
+      consent boolean not null default false
+    );
+
+    -- RLS (Row Level Security)
+    alter table public.leads enable row level security;
+    create policy "anon_insert_leads" on public.leads
+      for insert to anon with check (true);
+
+    -- You may prefer to insert via a serverless function instead of anon key for stricter security.
+  -->
+</body>
+</html>
